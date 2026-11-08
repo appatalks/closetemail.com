@@ -2,8 +2,8 @@ name: OnlyPuppies Bluesky Workflow
 
 on:
   schedule:
-    - cron: "20 04 * * 2,4" # Runs twice a day, at 1:00 PM and 10:00 PM UTC
-
+    - cron: "0 0 1 * *"
+    
   workflow_dispatch:
     # Allows manual triggers of the workflow for testing.
 
